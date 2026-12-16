@@ -1,0 +1,76 @@
+# Deep Learning – Learning Repository
+
+This repository contains my notes, Google Colab notebooks, code implementations, and practical experiments as I learn **Deep Learning**.
+
+I am currently learning Deep Learning through the **CampusX Deep Learning course**, focusing on understanding core concepts and implementing them practically using Python.
+
+## 🎯 Objectives
+
+- Build a strong foundation in Deep Learning.
+- Understand neural networks and how they work.
+- Implement concepts through hands-on coding.
+- Practice with real-world datasets.
+- Document my learning journey and progress.
+
+## 🛠️ Tech Stack
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- TensorFlow / Keras
+- Google Colab
+- Git & GitHub
+
+## 📚 Topics Covered
+
+This section will be updated as I progress through the course.
+
+- [ ] Introduction to Deep Learning
+- [ ] Artificial Neural Networks (ANN)
+- [ ] Perceptron
+- [ ] Forward Propagation
+- [ ] Backpropagation
+- [ ] Activation Functions
+- [ ] Loss Functions
+- [ ] Gradient Descent
+- [ ] Optimizers
+- [ ] Model Training and Evaluation
+- [ ] Regularization
+- [ ] Convolutional Neural Networks (CNN)
+- [ ] Recurrent Neural Networks (RNN)
+
+## 📂 Repository Structure
+
+```text
+Deep-Learning/
+│
+├── Notebooks/
+│   ├── 01_Introduction.ipynb
+│   ├── 02_ANN.ipynb
+│   ├── 03_Backpropagation.ipynb
+│   └── ...
+│
+├── README.md
+└── requirements.txt
+```
+
+## 📈 Learning Approach
+
+My approach is to:
+1. Understand the theoretical concepts.
+2. Implement them using Python.
+3. Experiment with different datasets and parameters.
+4. Analyze model performance.
+5. Maintain organized notebooks for future reference.
+
+## 🚀 Goal
+
+To develop strong practical knowledge of Deep Learning and gradually build real-world AI/ML projects.
+
+---
+
+**Learning in Progress 🚀**
+
+This repository will be continuously updated as I explore new concepts and improve my Deep Learning skills.
